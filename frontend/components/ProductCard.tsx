@@ -70,7 +70,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, index = 0 }) => {
             <div className="absolute top-3 right-3 z-20">
               <motion.span
                 className="bg-gradient-to-r from-red-500 to-pink-500 text-white px-2 py-1 rounded-full text-xs font-bold shadow-lg"
-                animate={{ pulse: [1, 1.1, 1] }}
+                animate={{ scale: [1, 1.1, 1] }}
                 transition={{ duration: 2, repeat: Infinity }}
               >
                 🔥 Only {product.stock} left!
