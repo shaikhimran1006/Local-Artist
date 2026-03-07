@@ -58,6 +58,19 @@ stan-it-care/
 └── README.md               # This file
 ```
 
+## 🍴 Fork & Run on Your Account
+
+1. Click the **Fork** button at the top-right of this page on GitHub.
+2. Clone your fork:
+   ```bash
+   git clone https://github.com/<your-username>/Local-Artist.git
+   cd Local-Artist
+   ```
+3. Follow the **Quick Start** steps below.
+4. Push your changes and open Pull Requests against your own fork at any time.
+
+A **GitHub Actions CI workflow** (`.github/workflows/ci.yml`) runs automatically on every push and pull request, linting, testing, and building both the frontend and backend so you always know your fork is healthy.
+
 ## 🚀 Quick Start
 
 ### Prerequisites
@@ -66,13 +79,14 @@ stan-it-care/
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
-cd stan-it-care
+git clone https://github.com/<your-username>/Local-Artist.git
+cd Local-Artist
 ```
 
 ### 2. Start the Frontend
 ```bash
 cd frontend
+cp .env.example .env.local   # configure NEXT_PUBLIC_API_URL if needed
 npm install
 npm run dev
 ```
@@ -81,10 +95,11 @@ Frontend runs on: http://localhost:3000
 ### 3. Start the Backend (Optional)
 ```bash
 cd backend
+cp .env.example .env         # add your GOOGLE_AI_API_KEY if needed
 npm install
 npm run dev
 ```
-Backend runs on: http://localhost:3001
+Backend runs on: http://localhost:3005
 
 ## 🎮 Usage Guide
 
